@@ -13,7 +13,8 @@ ice, and your name goes on the board in brass.
 
 - **Play**: open `game/index.html` in any browser — one static
   file, fully offline, no build step, no network, no assets. The
-  sheet, stones, brooms and clubhouse print are canvas-drawn;
+  sheet, stones, sweepers in team sweaters and clubhouse print
+  are canvas-drawn;
   every sound (granite clack, broom swish, clubhouse bell) is
   synthesized with WebAudio.
 - **Real curling, compressed**: three ends a match, four stones a
@@ -24,16 +25,25 @@ ice, and your name goes on the board in brass.
 - **Physics is the game**: fixed-step simulation with non-linear
   friction (a fast stone glides, a slow one bites) and curl that
   grows as speed falls, so the bend comes late. Sweeping makes a
-  stone run farther and straighter. Equal-mass granite collisions
+  stone run farther and straighter — brooms bite hardest as it
+  slows, so sweep late. Equal-mass granite collisions
   with restitution and a whisper of spin kick.
 - **Four ices**: standard, heavy frost (everything runs short),
   keen swinging ice (aim wider than feels sane), and mirror ice
   (touch weight or through the house). The weight that draws to
-  the button changes every round; the panel's ice report says how.
-- **An AI skip that plans**: the opponent forward-simulates
-  candidate draws, guards and takeouts with the same physics,
-  scores the resting house the way a skip would, and plays the
-  best — with execution error that shrinks each round.
+  the button changes every round, and the meter's GUARD / DRAW /
+  TEE / CONTROL / TAKEOUT marks are re-solved from the physics for
+  each ice, so the needle always means what it says.
+- **Four AI skips with temperaments**: each opponent
+  forward-simulates candidate draws, guards, freezes, takeouts
+  and the deliberate blank with the same physics, scores the
+  resting house in match context — hammer, blanking to keep it,
+  leading or trailing late — re-ranks the best shots under their
+  own execution error, and plays the best. Mrs. Grant out-draws
+  you, Hamish guards early and hits hard, Ingrid guards and
+  freezes on swinging ice, and the Frosthouse Skip will blank an
+  end rather than take a cheap point and hand you the hammer.
+  Their sweepers rescue a stone dying short, just as yours can.
 - **Complete loop**: clubhouse title with your cup record,
   how-to-play, championship bracket, opponent briefings, the
   sheet with a top-down House Scope for measuring, pause
