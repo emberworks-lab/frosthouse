@@ -7,7 +7,12 @@
 <style>
   /* Frosthouse club-print theme: walnut, paper, brass, ice. No webfonts,
      no images — every mark below is drawn by the canvas code. */
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0;
+      -webkit-user-select: none; user-select: none;
+      -webkit-touch-callout: none; }
+  input, textarea, [contenteditable] {
+    -webkit-user-select: text; user-select: text;
+    -webkit-touch-callout: default; }
   html, body { height: 100%; background: #141210; overflow: hidden; }
   body {
     font-family: Georgia, "Times New Roman", serif; color: #f3efe6;
